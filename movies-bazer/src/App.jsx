@@ -9,7 +9,7 @@ import TrailerModal from "./components/TrailerModal";
 import MovieDetailsModal from "./components/MovieDetailsModal";
 import Footer from "./components/Footer";
 
-import useMovies from "./hooks/useMovies";
+import useMovies from "./Hooks/useMovies";
 
 function App() {
   const {

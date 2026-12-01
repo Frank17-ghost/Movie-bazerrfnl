@@ -1,0 +1,6 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "npm install --prefix movies-bazer",
+  "buildCommand": "npm run build --prefix movies-bazer",
+  "outputDirectory": "movies-bazer/dist"
+}
